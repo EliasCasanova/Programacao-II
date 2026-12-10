@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Alunos da Turma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ARQUIVO PRONTO: não precisa alterar este arquivo. -->
+  <main class="container">
+    <header class="topo">
+      <!-- Para mostrar um logo, salve a imagem nesta pasta com o nome logo-ifsc.png -->
+      <div class="logo">
+        <img src="logo-ifsc.png" alt="Logo do IFSC"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+        <span class="logo-texto">IFSC</span>
+      </div>
+      <div>
+        <h1>Cadastro de Alunos da Turma</h1>
+        <p class="subtitulo">Cadastre cada aluno com nome, idade e matéria preferida</p>
+      </div>
+    </header>
+
+    <section class="cartao">
+      <h2>Dados do aluno</h2>
+      <div class="formulario">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" placeholder="Ex.: Ana Souza">
+
+        <label for="idade">Idade</label>
+        <input type="text" id="idade" placeholder="Ex.: 16">
+
+        <label for="materia">Matéria preferida</label>
+        <input type="text" id="materia" placeholder="Ex.: Programação">
+      </div>
+
+      <div class="botoes">
+        <button onclick="cadastrar()" class="principal">＋ Cadastrar</button>
+        <button onclick="consultar()">🔍 Consultar</button>
+        <button onclick="atualizar()">✏️ Atualizar</button>
+        <button onclick="excluir()" class="perigo">🗑️ Excluir</button>
+        <button onclick="listar()">📋 Listar</button>
+      </div>
+
+      <p id="mensagem" class="mensagem"></p>
+    </section>
+
+    <section class="cartao">
+      <div class="titulo-lista">
+        <h2>Alunos da turma</h2>
+        <span id="total" class="total"></span>
+      </div>
+      <div class="tabela-area">
+        <table>
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Idade</th>
+              <th>Matéria preferida</th>
+            </tr>
+          </thead>
+          <tbody id="tabela"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
